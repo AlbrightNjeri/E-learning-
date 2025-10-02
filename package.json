@@ -1,0 +1,25 @@
+{
+  "name": "vibecoding-elearning-platform",
+  "version": "1.0.0",
+  "description": "A mini e-learning platform prototype with course management and completion tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "elearning",
+    "education",
+    "courses",
+    "nodejs",
+    "express"
+  ],
+  "author": "VibeCoding Student",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Full Stack Web Development",
+    "shortDescription": "Master modern web development with React, Node.js, and MongoDB",
+    "fullDescription": "This comprehensive course takes you from beginner to professional web developer. Learn how to build responsive, dynamic web applications using the latest technologies and best practices in the industry.",
+    "duration": "12 weeks",
+    "difficulty": "Intermediate",
+    "thumbnail": "💻",
+    "instructor": "Sarah Johnson",
+    "learningObjectives": [
+      "Build responsive websites using HTML5, CSS3, and JavaScript",
+      "Create dynamic single-page applications with React",
+      "Develop RESTful APIs using Node.js and Express",
+      "Implement database operations with MongoDB",
+      "Deploy full-stack applications to the cloud"
+    ],
+    "modules": [
+      { "id": 1, "title": "HTML & CSS Fundamentals", "duration": "1 week" },
+      { "id": 2, "title": "JavaScript ES6+ Deep Dive", "duration": "2 weeks" },
+      { "id": 3, "title": "React Fundamentals", "duration": "2 weeks" },
+      { "id": 4, "title": "Node.js & Express", "duration": "2 weeks" },
+      { "id": 5, "title": "MongoDB & Database Design", "duration": "2 weeks" },
+      { "id": 6, "title": "Authentication & Security", "duration": "1 week" },
+      { "id": 7, "title": "Deployment & DevOps", "duration": "1 week" },
+      { "id": 8, "title": "Final Project", "duration": "1 week" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Data Science with Python",
+    "shortDescription": "Learn data analysis, visualization, and machine learning with Python",
+    "fullDescription": "Dive into the world of data science and unlock the power of Python for analyzing complex datasets. This course covers everything from data manipulation to building predictive models using industry-standard tools.",
+    "duration": "10 weeks",
+    "difficulty": "Beginner",
+    "thumbnail": "📊",
+    "instructor": "Dr. Michael Chen",
+    "learningObjectives": [
+      "Master Python programming for data analysis",
+      "Perform data cleaning and preprocessing with Pandas",
+      "Create compelling visualizations using Matplotlib and Seaborn",
+      "Apply statistical analysis techniques to real datasets",
+      "Build and evaluate machine learning models with scikit-learn",
+      "Work with Jupyter Notebooks for interactive coding"
+    ],
+    "modules": [
+      { "id": 1, "title": "Python Basics for Data Science", "duration": "1 week" },
+      { "id": 2, "title": "NumPy for Numerical Computing", "duration": "1 week" },
+      { "id": 3, "title": "Pandas for Data Manipulation", "duration": "2 weeks" },
+      { "id": 4, "title": "Data Visualization", "duration": "1.5 weeks" },
+      { "id": 5, "title": "Statistical Analysis", "duration": "1.5 weeks" },
+      { "id": 6, "title": "Introduction to Machine Learning", "duration": "2 weeks" },
+      { "id": 7, "title": "Real-world Data Projects", "duration": "1 week" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Digital Marketing Mastery",
+    "shortDescription": "Complete guide to SEO, social media, content marketing, and analytics",
+    "fullDescription": "Transform your digital marketing skills with this comprehensive course. Learn how to create effective marketing strategies, optimize for search engines, engage audiences on social media, and measure your success with analytics.",
+    "duration": "8 weeks",
+    "difficulty": "Beginner",
+    "thumbnail": "📱",
+    "instructor": "Emma Rodriguez",
+    "learningObjectives": [
+      "Develop comprehensive digital marketing strategies",
+      "Master SEO techniques to improve search rankings",
+      "Create engaging content for multiple platforms",
+      "Run effective social media campaigns",
+      "Use Google Analytics to track and optimize performance",
+      "Understand paid advertising on Google and Facebook"
+    ],
+    "modules": [
+      { "id": 1, "title": "Digital Marketing Foundations", "duration": "1 week" },
+      { "id": 2, "title": "SEO & Search Marketing", "duration": "2 weeks" },
+      { "id": 3, "title": "Content Marketing Strategy", "duration": "1.5 weeks" },
+      { "id": 4, "title": "Social Media Marketing", "duration": "1.5 weeks" },
+      { "id": 5, "title": "Email Marketing", "duration": "1 week" },
+      { "id": 6, "title": "Analytics & Optimization", "duration": "1 week" }
+    ]
+  }
+]

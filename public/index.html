@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeCoding Academy - Learn at Your Own Pace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">🎓 VibeCoding Academy</h1>
+                <nav class="nav">
+                    <a href="#" class="nav-link active" id="allCoursesTab">Courses</a>
+                    <a href="#" class="nav-link" id="myLearningTab">My Learning</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <h2 class="hero-title">Start Your Learning Journey Today</h2>
+                <p class="hero-description">Explore our curated collection of courses designed to boost your skills and advance your career.</p>
+            </section>
+
+            <!-- Course Listing -->
+            <section class="courses-section">
+                <h3 class="section-title">Available Courses</h3>
+                <div id="coursesGrid" class="courses-grid">
+                    <!-- Course cards will be dynamically inserted here -->
+                    <div class="loading">Loading courses...</div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Course Details Modal -->
+    <div id="courseModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            
+            <div class="course-details">
+                <!-- Course header -->
+                <div class="course-header">
+                    <div class="course-thumbnail-large" id="modalThumbnail">💻</div>
+                    <div class="course-header-info">
+                        <h2 class="course-title-large" id="modalTitle">Course Title</h2>
+                        <p class="course-instructor">
+                            <span class="instructor-icon">👨‍🏫</span>
+                            <span id="modalInstructor">Instructor Name</span>
+                        </p>
+                        <div class="course-meta">
+                            <span class="meta-item">
+                                <span class="meta-icon">⏱️</span>
+                                <span id="modalDuration">Duration</span>
+                            </span>
+                            <span class="meta-item">
+                                <span class="meta-icon">📊</span>
+                                <span id="modalDifficulty">Difficulty</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course description -->
+                <div class="course-section">
+                    <h3 class="section-heading">About This Course</h3>
+                    <p class="course-description" id="modalDescription">Course description goes here</p>
+                </div>
+
+                <!-- Learning objectives -->
+                <div class="course-section">
+                    <h3 class="section-heading">What You'll Learn</h3>
+                    <ul class="objectives-list" id="modalObjectives">
+                        <!-- Objectives will be inserted here -->
+                    </ul>
+                </div>
+
+                <!-- Modules -->
+                <div class="course-section">
+                    <h3 class="section-heading">Course Modules</h3>
+                    <div class="modules-list" id="modalModules">
+                        <!-- Modules will be inserted here -->
+                    </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="course-actions">
+                    <button id="completeBtn" class="btn btn-primary">
+                        <span class="btn-icon">✓</span>
+                        Mark as Completed
+                    </button>
+                    <button id="uncompleteBtn" class="btn btn-secondary" style="display: none;">
+                        <span class="btn-icon">↺</span>
+                        Mark as Incomplete
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 VibeCoding Academy. Built for learning excellence.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
